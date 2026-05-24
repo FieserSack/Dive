@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://dive_main"]
+
+[ext_resource type="PackedScene" uid="uid://dive_prototype_level" path="res://scenes/world/prototype_level.tscn" id="1"]
+
+[node name="Main" type="Node"]
+
+[node name="PrototypeLevel" parent="." instance=ExtResource("1")]

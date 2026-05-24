@@ -10,8 +10,8 @@
 
 | Phase | Name | Ziel (Kurz) | Dauer (Richtwert) | Status |
 |-------|------|-------------|-------------------|--------|
-| [0](phases/phase-00-foundation.md) | Foundation | Repo, Godot-Projekt, Konventionen | 3–5 Tage | Entwurf |
-| [1](phases/phase-01-prototype.md) | Prototype | Spielbarer Kernloop (Bewegung, Sauerstoff, Tiefe) | 2–3 Wochen | Entwurf |
+| [0](phases/phase-00-foundation.md) | Foundation | Repo, Godot-Projekt, Konventionen | 3–5 Tage | Umgesetzt |
+| [1](phases/phase-01-prototype.md) | Prototype | Spielbarer Kernloop (Bewegung, Sauerstoff, Tiefe) | 2–3 Wochen | Umgesetzt |
 | [2](phases/phase-02-vertical-slice.md) | Vertical Slice | Ein biomischer Abschnitt in Final-Ästhetik | 3–5 Wochen | Entwurf |
 | [3](phases/phase-03-world-expansion.md) | World Expansion | Verbundene Welt, Zonen, Metroidvania-light | 6–10 Wochen | Entwurf |
 | [4](phases/phase-04-polish.md) | Polish | Game Feel, Audio, Shader, Performance | 3–5 Wochen | Entwurf |
@@ -64,4 +64,4 @@ flowchart LR
 
 ## Aktueller Fokus
 
-**→ [Phase 0: Foundation](phases/phase-00-foundation.md)**
+**→ [Phase 2: Vertical Slice](phases/phase-02-vertical-slice.md)**

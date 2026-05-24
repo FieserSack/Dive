@@ -1,0 +1,14 @@
+---
+description: GDScript- und Godot-4-Konventionen für Dive
+globs: "**/*.{gd,tscn,tres,gdshader}"
+alwaysApply: false
+---
+
+# Dive — GDScript
+
+- **Naming:** `snake_case` für Variablen/Funktionen, `PascalCase` für Klassen/Nodes, Signale mit Verb (`oxygen_changed`)
+- **Autoloads:** `GameState`, `OxygenManager`, `DepthTracker` — keine Duplikate in Scenes
+- **Magic Numbers:** Balancing-Werte in `res://config/*.tres`, nicht in `.tscn`
+- **Signals:** Bevorzugt über Autoloads/Groups statt direkter Node-Pfade quer durch die Szene
+- **Gruppen:** Spieler in Gruppe `player`
+- **Kommentare:** Nur für nicht-offensichtliche Spielregeln (Tiefe, Sauerstoff-Formeln)

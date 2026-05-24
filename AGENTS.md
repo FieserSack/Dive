@@ -4,6 +4,7 @@
 
 ## Projektstruktur (relevant für Agenten)
 
+- **Godot-Projekt:** `project.godot`, Spielinhalt unter `scenes/`, `scripts/`, `assets/`, `config/` (`res://…`)
 - **Pläne:** [docs/plans/INDEX.md](docs/plans/INDEX.md) — Plan-Index; Phasenpläne in [docs/plans/phases/](docs/plans/phases/)
 - **Cursor-Konfiguration:** [.cursor/](.cursor/) — Rules, Skills, Hooks (siehe [.cursor/README.md](.cursor/README.md))
 

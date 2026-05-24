@@ -1,0 +1,83 @@
+[gd_scene load_steps=8 format=3 uid="uid://dive_prototype_level"]
+
+[ext_resource type="Script" path="res://scripts/world/prototype_level.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dive_player" path="res://scenes/player/player.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://dive_air_bubble" path="res://scenes/world/air_bubble.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://dive_hud" path="res://scenes/ui/hud.tscn" id="4"]
+[ext_resource type="TileSet" path="res://assets/sprites/tile_set.tres" id="5"]
+[ext_resource type="Shader" path="res://assets/shaders/depth_color.gdshader" id="6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_depth"]
+shader = ExtResource("6")
+shader_parameter/depth = 0.0
+shader_parameter/max_depth = 800.0
+
+[node name="PrototypeLevel" type="Node2D"]
+script = ExtResource("1")
+waterline_y = 280.0
+world_bounds = Rect2(-64, -64, 2400, 3200)
+
+[node name="DepthBackground" type="ColorRect" parent="."]
+z_index = -20
+offset_right = 2400.0
+offset_bottom = 3200.0
+color = Color(0.32, 0.62, 0.82, 1)
+material = SubResource("ShaderMaterial_depth")
+
+[node name="ParallaxFar" type="Parallax2D" parent="."]
+z_index = -15
+scroll_scale = Vector2(0.15, 0.1)
+repeat_size = Vector2(2400, 3200)
+
+[node name="Layer" type="ColorRect" parent="ParallaxFar"]
+offset_right = 2400.0
+offset_bottom = 3200.0
+color = Color(0.2, 0.45, 0.65, 0.35)
+
+[node name="ParallaxMid" type="Parallax2D" parent="."]
+z_index = -12
+scroll_scale = Vector2(0.35, 0.25)
+repeat_size = Vector2(2400, 3200)
+
+[node name="Layer" type="ColorRect" parent="ParallaxMid"]
+offset_top = 400.0
+offset_right = 2400.0
+offset_bottom = 2000.0
+color = Color(0.15, 0.55, 0.6, 0.25)
+
+[node name="ParallaxNear" type="Parallax2D" parent="."]
+z_index = -10
+scroll_scale = Vector2(0.55, 0.4)
+repeat_size = Vector2(2400, 3200)
+
+[node name="Layer" type="ColorRect" parent="ParallaxNear"]
+offset_top = 800.0
+offset_right = 2400.0
+offset_bottom = 2800.0
+color = Color(0.1, 0.35, 0.5, 0.2)
+
+[node name="WaterlineVisual" type="ColorRect" parent="."]
+z_index = -5
+offset_left = -64.0
+offset_top = 276.0
+offset_right = 2336.0
+offset_bottom = 284.0
+color = Color(0.45, 0.85, 1, 0.35)
+
+[node name="Terrain" type="TileMapLayer" parent="."]
+position = Vector2(0, 0)
+tile_set = ExtResource("5")
+
+[node name="AirBubbleShallow" parent="." instance=ExtResource("3")]
+position = Vector2(360, 520)
+
+[node name="AirBubbleDeep" parent="." instance=ExtResource("3")]
+position = Vector2(520, 820)
+
+[node name="AirBubbleCave" parent="." instance=ExtResource("3")]
+position = Vector2(280, 1080)
+
+[node name="Player" parent="." instance=ExtResource("2")]
+position = Vector2(200, 250)
+
+[node name="HUD" parent="." instance=ExtResource("4")]

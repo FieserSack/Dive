@@ -86,6 +86,7 @@ res://
   scenes/player/     scenes/world/     scenes/ui/
   scripts/autoload/  scripts/player/
   assets/sprites/    assets/audio/     assets/shaders/
+  config/
 ```
 
 **Autoloads:** `OxygenManager`, `DepthTracker`, `GameState`
